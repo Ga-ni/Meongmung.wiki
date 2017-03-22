@@ -34,8 +34,8 @@ Welcome to the Meongmung wiki!
 
 <Contents in details>
  - The information that need to keep pet
- : Basic information of keeping pet is in our application. Additional information 
-   that users want to upload is sent to app operator. And then, operator examine it and upload.
+ : Basic information of keeping pet is in our application. Additional information that 
+   users want to upload is sent to app operator. And then, operator examine it and upload.
 
  - Creating a pet social networking site
  : We will make SNS function. So users can post notices.
