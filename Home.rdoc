@@ -34,24 +34,27 @@ Welcome to the Meongmung wiki!
 
 <Contents in details>
  - The information that need to keep pet
- : Basic information of keeping pet is in our application. Additional information that users want to upload is sent to app operator.
-   And then, operator examine it and upload.
+ : Basic information of keeping pet is in our application. Additional information 
+   that users want to upload is sent to app operator. And then, operator examine it and upload.
 
  - Creating a pet social networking site
  : We will make SNS function. So users can post notices.
 
  - Pet care with CCTV feature
- : If user has device that can shoot video (e.g. smart phone, camera) and can network with user’s smart phone, 
-   the user can watch pet.
+ : If user has device that can shoot video (e.g. smart phone, camera) 
+   and can network with user’s smart phone, the user can watch pet.
 
  - Recommend the products necessary for pets
- : Users can recommend the products that they actually used. And they post URL address of product site.  
+ : Users can recommend the products that they actually used. 
+   And they post URL address of product site.  
 
  - Looking for a nearby animal hospital
- : This application tells the location of the nearest animal hospital from the current location when the pet is sick or injured.
+ : This application tells the location of the nearest animal hospital 
+   from the current location when the pet is sick or injured.
 
  - Calculating the age of pet
- : This application calculate the actual age of the pet for those who keep a pet but don’t know the actual age of the pet.
+ : This application calculate the actual age of the pet for those who 
+   keep a pet but don’t know the actual age of the pet.
 
  - Chasing the pet’s location
  : This application can show the pet’s location with GPS device.
