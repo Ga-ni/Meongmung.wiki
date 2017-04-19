@@ -34,13 +34,15 @@
  - The user can select the random mode or the selection mode.
   : When you launch the app, random mode and select mode buttons appear on the screen.
  - If you select the random mode, the user is recommended for food through a ladder ride.
-  : Random food enters the ladder rides, and the user selects one of the numbers and receives food recommendation.
- - When you select a selection mode, two options appear (meat or not meat), and the user selects one according to his / 
-   her taste. After making a total of three selections, the foods that belong to the range selected by the user are 
-   displayed.
+  : Random food enters the ladder rides, and the user selects one of the numbers 
+    and receives food recommendation.
+ - When you select a selection mode, two options appear (meat or not meat), 
+   and the user selects one according to his / her taste. After making a total of 
+   three selections, the foods that belong to the range selected by the user are displayed.
  - The food items which are displayed on the screen are sorted by price.
   : You can choose cheap food by listing food in price order.
- - When the user selects one of the displayed foods, the restaurant information for the food is displayed.
+ - When the user selects one of the displayed foods, the restaurant information 
+   for the food is displayed.
   : You can choose cheap food by listing food in price order.
  - There is a Dutch feature.
   : The first screen of the app has a Dutch button, which allows you to do Dutch.
@@ -49,14 +51,17 @@
 <Key features>
  - The user can select the random mode or the selection mode.
  - If you select the random mode, the user is recommended for food through a ladder ride.
- - When you select a selection mode, two options appear, and the user selects one according to his / her taste. After 
-   making a total of three selections, the foods that belong to the range selected by the user are displayed.
+ - When you select a selection mode, two options appear, and the user selects one 
+   according to his / her taste. After making a total of three selections, 
+   the foods that belong to the range selected by the user are displayed.
  - The food items which are displayed on the screen are sorted by price.
- - When the user selects one of the displayed foods, the restaurant information for the food is displayed.
+ - When the user selects one of the displayed foods, the restaurant information
+   for the food is displayed.
  - There is a Dutch feature.
 
 <Difference from other existing apps>
- Other existing apps are just recommend restaurant but Our app recommend food according to people's taste and liking. 
+ Other existing apps are just recommend restaurant 
+ but Our app recommend food according to people's taste and liking. 
 
 
 <Roles of each member>
