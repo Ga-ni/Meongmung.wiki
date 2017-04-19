@@ -1,7 +1,5 @@
-Welcome to the Meongmung wiki!
-
 <Title>
- pet IT's book (펫있으북)
+ 레잇고 (Recommend Eat Go)
 
 
 <Member information>
@@ -21,62 +19,51 @@ Welcome to the Meongmung wiki!
 
 
 <Brief description>
- Pet care application
+ App that recommend for That suits your taste(or wants to eat)
 
 
 
 <Target>
- - A pet keeper
- - people who begin to keep pets first
- - people who keep pets but have a few information
+ - Student or faculty of Gachon Univ.
+ - Newcomers to Gachon Univ.
+ - A person who can’t choose food Because of obstacle for decision.
 
 
 
 <Contents in details>
- - The information that need to keep pet
- : Basic information of keeping pet is in our application. Additional information that 
-   users want to upload is sent to app operator. And then, operator examine it and upload.
-
- - Creating a pet social networking site
- : We will make SNS function. So users can post notices.
-
- - Pet care with CCTV feature
- : If user has device that can shoot video (e.g. smart phone, camera) 
-   and can network with user’s smart phone, the user can watch pet.
-
- - Recommend the products necessary for pets
- : Users can recommend the products that they actually used. 
-   And they post URL address of product site.  
-
- - Looking for a nearby animal hospital
- : This application tells the location of the nearest animal hospital 
-   from the current location when the pet is sick or injured.
-
- - Calculating the age of pet
- : This application calculate the actual age of the pet for those who 
-   keep a pet but don’t know the actual age of the pet.
-
- - Chasing the pet’s location
- : This application can show the pet’s location with GPS device.
-
+ - The user can select the random mode or the selection mode.
+  : When you launch the app, random mode and select mode buttons appear on the screen.
+ - If you select the random mode, the user is recommended for food through a ladder ride.
+  : Random food enters the ladder rides, and the user selects one of the numbers and receives food recommendation.
+ - When you select a selection mode, two options appear (meat or not meat), and the user selects one according to his / 
+   her taste. After making a total of three selections, the foods that belong to the range selected by the user are 
+   displayed.
+ - The food items which are displayed on the screen are sorted by price.
+  : You can choose cheap food by listing food in price order.
+ - When the user selects one of the displayed foods, the restaurant information for the food is displayed.
+  : You can choose cheap food by listing food in price order.
+ - There is a Dutch feature.
+  : The first screen of the app has a Dutch button, which allows you to do Dutch.
 
 
 <Key features>
- - The information that need to keep pet
- - Creating a pet social networking site
- - Pet care with CCTV feature
- - Recommend the products necessary for pets
- - Looking for a nearby animal hospital
- - Calculating the age of pet
- - Chasing the pet’s location
+ - The user can select the random mode or the selection mode.
+ - If you select the random mode, the user is recommended for food through a ladder ride.
+ - When you select a selection mode, two options appear, and the user selects one according to his / her taste. After 
+   making a total of three selections, the foods that belong to the range selected by the user are displayed.
+ - The food items which are displayed on the screen are sorted by price.
+ - When the user selects one of the displayed foods, the restaurant information for the food is displayed.
+ - There is a Dutch feature.
 
+<Difference from other existing apps>
+ Other existing apps are just recommend restaurant but Our app recommend food according to people's taste and liking. 
 
 
 <Roles of each member>
  [Proposal]
  - 홍명표 : Provide a variety of idea and idea actualization
  - 한다혜 : Provide a variety of idea and select and aggregate idea
- - 유가은 : Provide a variety of idea and manage repository
+ - 유가은 : Provide a variety of idea and manage Github repository
 
  [Final report]
  - Modify and supplement proposal by meeting together
